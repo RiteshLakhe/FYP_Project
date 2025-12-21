@@ -44,10 +44,10 @@ const Footer = () => {
                 <p className="font-semibold">Contact Us</p>
               </li>
               <li className="pb-2">
-                <p>+977 9824155217</p>
+                <p>+977 9841431647</p>
               </li>
               <li className="pb-2">
-                <p>user@gmail.com</p>
+                <p>ritesh@gmail.com</p>
               </li>
               <li className="pb-2">
                 <p>Naxal, Kathmandu</p>
@@ -58,7 +58,7 @@ const Footer = () => {
 
         <hr className="w-full" />
         <div className="mt-5 mb-10 flex flex-col md:flex-row w-full gap-5 md:gap-0 md:items-center justify-between">
-          <p>© 2024 Rent Ease . All Right Reserved</p>
+          <p>© 2025 Rent Ease . All Right Reserved</p>
           <div className="space-y-2">
             <p>Follow us on</p>
             <div className="w-full flex flex-row md:justify-between gap-8">
