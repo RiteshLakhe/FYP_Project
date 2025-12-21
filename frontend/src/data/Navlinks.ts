@@ -39,6 +39,7 @@ export const followUsLinks = [
         icon: FaFacebook ,
         path: ""
     },
+
     {
         icon: FaInstagram,
         path: ""
